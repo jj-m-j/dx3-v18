@@ -1,0 +1,19 @@
+{
+  "name": "dx3-v18",
+  "private": true,
+  "type": "module",
+  "description": "河北定兴第三中学 V18",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/noto-sans-sc": "^5.3.2",
+    "@fontsource/noto-serif-sc": "^5.3.2",
+    "gsap": "^3.15.1",
+    "puppeteer-core": "^26.0.0"
+  },
+  "version": "18.0.0",
+  "scripts": {
+    "test": "bash tools/build.sh smoke",
+    "render": "bash tools/build.sh all",
+    "verify": "bash tools/verify.sh"
+  }
+}

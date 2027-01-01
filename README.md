@@ -234,4 +234,11 @@ grep -rilE --include='*.js' --include='*.mjs' --include='*.html' --include='*.js
 
 ---
 
-基础引擎：`sqyCoder/school-promo-film`，来源提交 `ff9a9bd7a88b09b5b0ba8d3d7cafedc463cfa6b0`。相关许可见 [licenses/](licenses/)。代码许可不自动覆盖校园素材、音乐、字标和第三方标志。原版交付曾使用已渲染的部分整数帧；本项目从源码重新绘制，浏览器及字体版本也可能影响像素，不要求重渲结果与参考 MP4 逐字节相同。
+## 许可
+
+本项目采用 **MIT** 许可证发布，全文见 [LICENSE](LICENSE)。
+
+基础引擎：`sqyCoder/school-promo-film`（MIT），来源提交 `ff9a9bd7a88b09b5b0ba8d3d7cafedc463cfa6b0`；字体与第三方许可见 [licenses/](licenses/)。代码许可不自动覆盖校园素材、音乐、字标和第三方标志。
+
+原版交付曾使用已渲染的部分整数帧；本项目从源码重新绘制，浏览器及字体版本也可能影响像素，不要求重渲结果与参考 MP4 逐字节相同。
+

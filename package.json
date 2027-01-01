@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "description": "河北定兴第三中学 V18",
+  "license": "MIT",
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@fontsource/noto-sans-sc": "^5.3.2",
